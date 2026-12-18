@@ -1,0 +1,11 @@
+const AppointmentStatus = Object.freeze({
+    AVAILABLE: 'DISPONIBLE',
+    SCHEDULED: 'RESERVADO',
+    CONFIRMED: 'CONFIRMADO',
+    CANCELLED: 'CANCELADO',
+    COMPLETED: 'REALIZADO',
+    PENDING_CONFIRMATION: 'CONFIRMACION_PENDIENTE',
+    RESCHEDULED: 'REPROGRAMADO'
+});
+
+module.exports = { AppointmentStatus };
